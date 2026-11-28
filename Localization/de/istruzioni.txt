@@ -1,0 +1,109 @@
+Maroon Season – The Boardgame ist ein kooperatives Ressourcenmanagementspiel für 1–4 Spieler.
+
+HAUPTBESTANDTEILE:
+
+- 1 Spielbrett
+- 4 Charaktere mit je einer Karte und Spielfigur
+- 1 Karrenmarker
+- Ressourcenmarker:
+  - Kastanien [CASTAGNE] (0–20)
+  - Mehl [FARINA] (0–20)
+  - Vorräte [PROVVISTE] (0–20)
+  - Brennholz [LEGNA] (0–20)
+  - Harmonie [ARMONIA] (0–20)
+- 1 Tagesmarker (1–10)
+- 1 Tageszeitmarker (Morgen, Nachmittag und Abend)
+- 7 Ortskartenstapel mit insgesamt 118 Karten
+- 1 Tageskartenstapel mit 20 Karten
+- 1 Winterzielkartenstapel mit 15 Karten (leicht, normal und schwer)
+
+SPIELVORBEREITUNG:
+
+Mische alle Stapel und lege sie verdeckt auf die vorgesehenen Plätze des Spielbretts.
+Jeder Spieler nimmt die Spielfigur und die dazugehörige Charakterkarte.
+Lege den Karrenmarker auf den Markt.
+In jeder Partie sind unabhängig von der Spielerzahl immer 4 Charaktere vorhanden.
+
+SPIELZIEL:
+
+Ziel des Spiels ist es, die Familie auf den Winter vorzubereiten, indem während der Kastanienzeit Ressourcen gesammelt und umgewandelt werden. Das Spiel dauert insgesamt 10 Tage. Am Ende des zehnten Tages wird geprüft, ob die Familie die Ziele der Winterzielkarte erreicht hat:
+
+- Vorräte [PROVVISTE]
+- Brennholz [LEGNA]
+- Harmonie [ARMONIA]
+
+Die Spieler gewinnen, wenn sie alle drei Ziele erreicht haben.
+Wird auch nur eines der drei Ziele nicht erreicht, verlieren die Spieler.
+Die Ressourcen werden erst am Ende des zehnten Tages geprüft, niemals vorher. Selbst wenn die Ziele während des Spiels erreicht werden, muss weitergespielt werden: Negative und unerwartete Ereignisse können noch Ressourcenverluste verursachen.
+Je nach Winterzielkarte gibt es drei Schwierigkeitsstufen: leicht, normal und schwer.
+
+RESSOURCEN:
+
+- Kastanien [CASTAGNE] sind die wichtigste Ernte der Saison. Sie werden vor allem im Kastanienhain und im Fernen Wald gesammelt. Sie dienen zur Herstellung von Mehl in der Mühle.
+
+- Mehl [FARINA] entsteht durch die Umwandlung von Kastanien in der Mühle. Es wird zum Kochen von Vorräten benötigt.
+
+- Vorräte [PROVVISTE] sind die für den Winter gelagerten Lebensmittel. Sie werden vor allem in der Küche gewonnen. Sie gehören zu den drei Ressourcen, die zum Sieg erforderlich sind.
+
+- Brennholz [LEGNA] steht für die Wärme des Hauses. Es wird vor allem im Nahen Wald und Fernen Wald gesammelt. Es wird sowohl zum Kochen als auch als Endziel benötigt.
+
+- Harmonie [ARMONIA] steht für das seelische Wohlbefinden der Familie. Sie wird vor allem an der Feuerstelle gewonnen. Sie ist zum Sieg erforderlich, denn es genügt nicht, den Winter zu überleben: Die Familie muss zusammenhalten.
+
+Wichtig: Jede Ressource ist auf 20 begrenzt. Würde eine Ressource über 20 steigen, bleibt sie bei 20 und der Überschuss wird ignoriert. Dasselbe Prinzip gilt, wenn eine Ressource entfernt werden soll, die nicht vorhanden ist.
+
+SPIELDAUER:
+
+Das Spiel dauert 10 Tage. Jeder Tag ist in drei Abschnitte unterteilt:
+- Morgen
+- Nachmittag
+- Abend
+
+ORTE:
+
+Auf dem Spielbrett befinden sich folgende Orte:
+- Markt
+- Küche
+- Mühle
+- Kastanienhain
+- Naher Wald
+- Ferner Wald
+- Feuerstelle
+
+Jeder Charakter kann zu jeder Tageszeit einem verfügbaren Ort zugewiesen werden, sofern Karten oder besondere Orte keine Einschränkungen vorgeben.
+
+Die Eigenschaften jedes Ortes sind auf dem Spielbrett angegeben.
+
+SPIELZUG:
+
+A. Tageszähler vorrücken
+Zu Beginn jedes neuen Tages wird der Tageszähler um 1 erhöht (dies gilt erst ab dem zweiten Tag, da das Spiel bereits an Tag 1 beginnt).
+
+B. Tageskarte ziehen
+Ziehe 1 Karte vom Tagesstapel und wende ihren Effekt an. Die Tageskarte steht für Wetter, Stimmung, unvorhergesehene Ereignisse und allgemeine Tagesbedingungen.
+
+C. Tageszeitmarker vorrücken (Morgen/Nachmittag/Abend)
+Vor Tagesende findet je ein vollständiger Zug am Morgen, Nachmittag und Abend statt. Rücke den Marker entsprechend vor.
+
+D. Charaktere an den verschiedenen Orten platzieren
+Die Spieler weisen die verfügbaren Charaktere den zur jeweiligen Tageszeit verfügbaren Orten zu.
+
+E. Orte auswerten
+Werte die Orte immer in dieser Reihenfolge aus: Markt, Küche, Mühle, Kastanienhain, Naher Wald, Ferner Wald und Feuerstelle (entsprechend der Reihenfolge der Kartenstapel auf dem Spielbrett).
+
+Jedes Mal, wenn ein Charakter einem Ort zugewiesen wird:
+- Ziehe zuerst 1 Ereigniskarte vom Stapel dieses Ortes und werte ihre Effekte aus.
+- Werte danach den auf dem Spielbrett angegebenen Standardeffekt des Ortes aus.
+
+Auch wenn mehrere Spieler am selben Ort sind, erfolgt die Auswertung Spieler für Spieler. Ein Spieler schließt alle Schritte seines Zuges ab, bevor der nächste an der Reihe ist. Eine Ereigniskarte wird nicht für spätere Züge behalten, es sei denn, ihr Text verlangt dies ausdrücklich. Wenn an diesem Ort keine Karten mehr gezogen werden können, mische den entsprechenden Ablagestapel, um den Stapel neu zu bilden. Verliere dann sofort 2 Harmonie (falls verfügbar), 1 Brennholz (falls verfügbar) und eine weitere Ressource deiner Wahl.
+
+Kehre anschließend zu Punkt C zurück (um vom Morgen zum Nachmittag und vom Nachmittag zum Abend zu wechseln).
+
+Nach Auswertung des Abendzuges endet der Tag (kehre zu Punkt A zurück).
+
+F. Am Ende des zehnten Tages wird geprüft, ob die Ziele erreicht wurden.
+
+CHARAKTERE:
+
+Jeder Charakter hat eine besondere Fähigkeit, die nur einmal pro Partie eingesetzt werden kann, sowie Einschränkungen bei der Platzierung. Diese Informationen stehen direkt auf den jeweiligen Charakterkarten.
+
+Wird ein Charakter durch eine Ereigniskarte „müde“ oder „krank“, setzt er zur nächsten Tageszeit aus (Morgen, Nachmittag oder Abend).

@@ -1,0 +1,23 @@
+UN JEU DE :
+Stelex Software
+
+MUSIQUE ET EFFETS SONORES :
+(Provenant de Pixabay.com)
+« Autumn Cozy » par AtlasAudio
+« Autumn Ambient » par SoundReality
+
+POLICE DE CARACTÈRES :
+(Provenant de Google Fonts)
+« Libre Baskerville » par Impallari Type
+
+REMERCIEMENTS PARTICULIERS :
+Filippo Zanoli (idée originale)
+
+DÉCLARATION RELATIVE À L’ASSISTANCE DE L’IA :
+Le jeu a été développé par un développeur humain avec l’aide d’outils de programmation assistée par intelligence artificielle, utilisés pour l’apprentissage, la revue du code, le débogage, l’optimisation, la refactorisation et le nettoyage du code. Ce jeu contient des éléments graphiques générés par l’IA. Il ne contient ni musique, ni dialogues, ni conception de jeu, ni contenu de jeu générés par l’IA. Toutes les décisions créatives et tous les contenus du jeu ont été réalisés par les développeurs et/ou les artistes mentionnés dans les crédits, le cas échéant.
+
+CE JEU NUMÉRIQUE EST GRATUIT (FREEWARE) !
+
+Copyright © 2026
+Tous droits réservés
+Stelex Software

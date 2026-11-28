@@ -1,0 +1,109 @@
+Maroon Season – The Boardgame is a cooperative resource management game for 1–4 players.
+
+MAIN COMPONENTS:
+
+- 1 board
+- 4 characters, each with a card and piece
+- 1 cart token
+- resource tokens:
+  - Chestnuts [CASTAGNE] (0–20)
+  - Flour [FARINA] (0–20)
+  - Provisions [PROVVISTE] (0–20)
+  - Firewood [LEGNA] (0–20)
+  - Harmony [ARMONIA] (0–20)
+- 1 Day marker (1–10)
+- 1 Time of day marker (morning, afternoon and evening)
+- 7 Location decks, with a total of 118 cards
+- 1 Day deck of 20 cards
+- 1 Final Winter Objective deck of 15 cards (easy, normal and hard)
+
+INITIAL SETUP:
+
+Shuffle all decks and place them face down in their designated positions on the board.
+Each player takes the character piece and the corresponding card.
+Place the Cart token at the Market.
+There are always 4 characters in every game, regardless of the number of players.
+
+AIM OF THE GAME:
+
+The aim is to prepare the family for winter by gathering and converting resources during chestnut season. The game lasts a total of 10 days. At the end of day ten, check whether the family has met the objectives required by the Final Winter Objective card:
+
+- Provisions [PROVVISTE]
+- Firewood [LEGNA]
+- Harmony [ARMONIA]
+
+The players win if they meet all three objectives.
+If even one of the three objectives is not met, they lose.
+Resources are checked only at the end of day ten, never earlier. Even if the objectives are reached during the game, play must continue: negative events and unforeseen circumstances may still cause resource losses.
+There are three difficulty levels based on the Final Winter Objective cards: easy, normal and hard.
+
+RESOURCES:
+
+- Chestnuts [CASTAGNE] are the main harvest of the season. They are obtained mainly at the Chestnut grove and in the Distant woods. They are used to produce Flour at the Mill.
+
+- Flour [FARINA] is obtained by converting Chestnuts at the Mill. It is used to cook Provisions.
+
+- Provisions [PROVVISTE] represent food stored for winter. They are obtained mainly in the Kitchen. They are one of the three resources required to win.
+
+- Firewood [LEGNA] represents the warmth of the home. It is obtained mainly in the Nearby woods and Distant woods. It is used both for cooking and as a final objective.
+
+- Harmony [ARMONIA] represents the emotional well-being of the family. It is obtained mainly at the Hearth. It is essential to win, because surviving winter is not enough: the family must remain united.
+
+Important: each resource has a maximum of 20. If a resource would increase beyond 20, it remains at 20 and the excess is ignored. The same principle applies when you are asked to remove a resource you do not have.
+
+GAME DURATION:
+
+The game lasts 10 days and each day is divided into three distinct periods:
+- Morning
+- Afternoon
+- Evening
+
+LOCATIONS:
+
+The following locations appear on the game board:
+- Market
+- Kitchen
+- Mill
+- Chestnut grove
+- Nearby woods
+- Distant woods
+- Hearth
+
+Each character may be assigned to an available location during each period, except where cards or special locations impose restrictions.
+
+Each location’s characteristics are shown on the board.
+
+GAME TURN:
+
+A. Advance the day counter
+At the beginning of each new day, advance the day counter by 1 (this applies only from the second day onwards, since the game begins on day 1).
+
+B. Draw the Day card
+Draw 1 card from the Day deck and apply its effect. The Day card represents weather, mood, unexpected events and general conditions for the day.
+
+C. Advance the time of day marker (morning/afternoon/evening)
+Before the day ends, there will be a complete turn in the morning, afternoon and evening. Advance the marker accordingly.
+
+D. Place characters at the various locations
+Players assign available characters to available locations during the current time of day.
+
+E. Resolve the locations
+Always resolve locations in this order: Market, Kitchen, Mill, Chestnut grove, Nearby woods, Distant woods and Hearth (following the order of the corresponding decks on the board).
+
+Whenever a character is assigned to a location:
+- first draw 1 event card from that location's deck and resolve its effects.
+- then resolve the standard location effect shown on the board.
+
+Even if several players are at the same location, resolve them one player at a time. One player completes all steps of their turn before the next player takes theirs. An event card is not retained for subsequent turns unless its text explicitly says to keep it. When no cards remain to be drawn at that location, shuffle its discard pile to rebuild the deck, then immediately lose 2 Harmony (if available), 1 Firewood (if available) and another resource of your choice.
+
+Then return to step C (to move from morning to afternoon and from afternoon to evening).
+
+After resolving the evening turn, the day ends (return to step A).
+
+F. At the end of day ten, check whether the objectives have been met.
+
+CHARACTERS:
+
+Each character has a special ability that can only be used once per game and restrictions on placement. This information is described directly on each character’s card.
+
+If a character becomes "tired" or "sick" through an event card, they skip the next period of the day (morning, afternoon or evening).

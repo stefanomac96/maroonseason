@@ -1,0 +1,109 @@
+Maroon Season – The Boardgame est un jeu coopératif de gestion des ressources pour 1 à 4 joueurs.
+
+COMPOSANTS PRINCIPAUX :
+
+- 1 plateau
+- 4 personnages avec leur carte et leur pion
+- 1 jeton Charrette
+- jetons Ressource :
+  - Châtaignes [CASTAGNE] (0–20)
+  - Farine [FARINA] (0–20)
+  - Provisions [PROVVISTE] (0–20)
+  - Bois [LEGNA] (0–20)
+  - Harmonie [ARMONIA] (0–20)
+- 1 marqueur Jour (1–10)
+- 1 marqueur Moment de la journée (matin, après-midi et soir)
+- 7 pioches Lieu, soit 118 cartes au total
+- 1 pioche Jour de 20 cartes
+- 1 pioche Objectif final pour l’hiver de 15 cartes (facile, normal et difficile)
+
+MISE EN PLACE :
+
+Mélangez toutes les pioches et placez-les face cachée à l’emplacement indiqué sur le plateau.
+Chaque joueur prend le pion Personnage et la carte correspondante.
+Placez le jeton Charrette au Marché.
+Chaque partie comporte toujours 4 personnages, quel que soit le nombre de joueurs.
+
+BUT DU JEU :
+
+Le but est de préparer la famille à l’arrivée de l’hiver en récoltant et en transformant des ressources pendant la saison des châtaignes. La partie dure 10 jours au total. À la fin du dixième jour, vérifiez si la famille a atteint les objectifs requis par la carte Objectif final pour l’hiver :
+
+- Provisions [PROVVISTE]
+- Bois [LEGNA]
+- Harmonie [ARMONIA]
+
+Les joueurs gagnent s’ils ont atteint les trois objectifs.
+Si un seul des trois objectifs n’est pas atteint, ils perdent.
+Le contrôle des ressources ne s’effectue qu’à la fin du dixième jour, jamais avant. Même si les objectifs sont atteints pendant la partie, il faut continuer à jouer : des événements négatifs et des imprévus pourraient encore faire perdre des ressources.
+Il existe trois niveaux de difficulté selon les cartes Objectif final pour l’hiver : facile, normal et difficile.
+
+RESSOURCES :
+
+- Les Châtaignes [CASTAGNE] représentent la principale récolte de la saison. On les obtient surtout à la Châtaigneraie et dans la Forêt lointaine. Elles servent à produire de la Farine au Moulin.
+
+- La Farine [FARINA] s’obtient en transformant les Châtaignes au Moulin. Elle sert à cuisiner des Provisions.
+
+- Les Provisions [PROVVISTE] représentent la nourriture conservée pour l’hiver. On les obtient surtout en Cuisine. Elles constituent l’une des trois ressources requises pour gagner.
+
+- Le Bois [LEGNA] représente la chaleur de la maison. On l’obtient surtout dans la Forêt proche et la Forêt lointaine. Il sert à cuisiner et constitue également un objectif final.
+
+- L’Harmonie [ARMONIA] représente le bien-être émotionnel de la famille. On l’obtient surtout au Foyer. Elle est nécessaire pour gagner, car survivre à l’hiver ne suffit pas : la famille doit rester unie.
+
+Important : chaque ressource est limitée à 20. Si une ressource devait dépasser 20, elle reste à 20 et l’excédent est ignoré. Le même principe s’applique lorsqu’il faut retirer une ressource que vous ne possédez pas.
+
+DURÉE DE LA PARTIE :
+
+La partie dure 10 jours et chaque jour est divisé en trois moments distincts :
+- Matin
+- Après-midi
+- Soir
+
+LIEUX :
+
+Les lieux suivants figurent sur le plateau :
+- Marché
+- Cuisine
+- Moulin
+- Châtaigneraie
+- Forêt proche
+- Forêt lointaine
+- Foyer
+
+Chaque personnage peut être affecté à un lieu disponible à chaque moment de la journée, sauf effets de cartes ou de lieux spéciaux.
+
+Les caractéristiques de chaque lieu sont indiquées sur le plateau.
+
+TOUR DE JEU :
+
+A. Avancer le compteur des jours
+Au début de chaque nouveau jour, avancez le compteur des jours de 1 (cette phase ne s’applique qu’à partir du deuxième jour, car la partie commence au jour 1).
+
+B. Piocher la carte Jour
+Piochez 1 carte de la pioche Jour et appliquez son effet. La carte Jour représente le climat, l’humeur, les imprévus et les conditions générales de la journée.
+
+C. Avancer le marqueur du moment de la journée (matin/après-midi/soir)
+Avant la fin de la journée, un tour complet a lieu le matin, l’après-midi et le soir. Avancez le marqueur en conséquence.
+
+D. Placer les personnages dans les différents lieux
+Les joueurs affectent les personnages disponibles aux lieux disponibles pendant le moment de la journée concerné.
+
+E. Résoudre les lieux
+Résolvez toujours les lieux dans cet ordre : Marché, Cuisine, Moulin, Châtaigneraie, Forêt proche, Forêt lointaine et Foyer (en suivant l’ordre des pioches correspondantes sur le plateau).
+
+Chaque fois qu’un personnage est affecté à un lieu :
+- piochez d’abord 1 carte événement de la pioche de ce lieu et résolvez ses effets.
+- résolvez ensuite l’effet standard du lieu indiqué sur le plateau.
+
+Même si plusieurs joueurs sont au même lieu, la résolution se fait joueur par joueur. Un joueur termine toutes les étapes de son tour avant de passer au suivant. Une carte événement n’est pas conservée pour les tours suivants, sauf si son texte le précise explicitement. Lorsqu’il ne reste plus de cartes à piocher dans ce lieu, mélangez la défausse correspondante pour reconstituer la pioche, puis perdez immédiatement 2 Harmonie (si disponibles), 1 Bois (si disponible) et une autre ressource au choix.
+
+Revenez ensuite au point C (pour passer du matin à l’après-midi, puis de l’après-midi au soir).
+
+Après la résolution du tour du soir, la journée se termine (revenez au point A).
+
+F. À la fin du dixième jour, vérifiez si les objectifs ont été atteints.
+
+PERSONNAGES :
+
+Chaque personnage a une capacité spécifique utilisable une seule fois par partie et des restrictions de placement. Ces informations sont décrites directement sur les cartes des personnages.
+
+Si un personnage devient « fatigué » ou « malade » à cause d’une carte événement, il passe le prochain moment de la journée (matin, après-midi ou soir).

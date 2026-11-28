@@ -1,0 +1,109 @@
+Maroon Season – The Boardgame è un gioco cooperativo di gestione risorse per 1–4 giocatori.  
+ 
+COMPONENTI PRINCIPALI:
+
+- 1 plancia  
+- 4 personaggi con relativa carta e pedina 
+- 1 segnalino carretto  
+- segnalini risorsa:  
+  - Castagne [CASTAGNE] (0-20)
+  - Farina [FARINA] (0-20)
+  - Provviste [PROVVISTE] (0-20)
+  - Legna [LEGNA] (0-20)
+  - Armonia [ARMONIA] (0-20)
+- 1 segnalino Giorno (1-10)
+- 1 segnalino Momento della giornata (mattina, pomeriggio e sera)
+- 7 mazzi di ogni Luogo per un totale complessivo di 118 carte
+- 1 mazzo Giornata da 20 carte
+- 1 mazzo Obiettivo Finale per l’Inverno da 15 carte (suddivise tra facile, normale e difficile)
+
+SETUP INIZIALE:
+
+Mescolare tutti i mazzi e metterli coperti al loro posto indicato sulla plancia.
+Ogni giocatore prende il segnalino personaggio e la relativa carta.
+Mettere il segnalino Carretto al Mercato.
+In ogni partita sono sempre presenti 4 personaggi, indipendentemente dal numero di giocatori.
+
+SCOPO DEL GIOCO:
+
+Lo scopo del gioco è preparare la famiglia all’arrivo dell’inverno, raccogliendo e trasformando risorse durante la stagione delle castagne. La partita dura un totale di 10 giorni. Alla fine del decimo giorno si controlla se la famiglia ha raggiunto gli obiettivi richiesti dalla carta Obiettivo Finale per l’Inverno:
+
+- Provviste [PROVVISTE]
+- Legna [LEGNA]
+- Armonia [ARMONIA]
+
+I giocatori vincono se hanno raggiunto tutti e tre gli obiettivi.
+Se anche solo uno dei tre obiettivi non viene raggiunto, i giocatori perdono. 
+Il controllo delle risorse si effettua solo alla fine del decimo giorno, mai prima. Anche se gli obiettivi vengono raggiunti durante la partita, bisogna comunque continuare a giocare: eventi negativi e imprevisti potrebbero ancora far perdere risorse.
+Ci sono tre livelli di difficoltà, in base alle carte Obiettivo Finale per l’Inverno: facile, normale e difficile.
+
+RISORSE:
+
+- Le Castagne [CASTAGNE] rappresentano il raccolto principale della stagione. Si ottengono soprattutto al Castagneto e al Bosco Lontano. Servono per produrre Farina al Mulino.
+
+- La Farina [FARINA] si ottiene trasformando Castagne al Mulino. Serve per cucinare Provviste. 
+
+- Le Provviste [PROVVISTE] rappresentano il cibo conservato per l’inverno. Si ottengono soprattutto in Cucina. Sono una delle tre risorse richieste per vincere.
+
+- La Legna [LEGNA] rappresenta il calore della casa. Si ottiene soprattutto nel Bosco vicino e nel Bosco Lontano. Serve sia per cucinare, sia come obiettivo finale.
+
+- L’Armonia [ARMONIA] rappresenta il benessere emotivo della famiglia. Si ottiene soprattutto al Focolare. È una risorsa necessaria per vincere, perché non basta sopravvivere all’inverno: la famiglia deve restare unita. 
+ 
+Importante: ogni risorsa ha un limite massimo di 20. Se una risorsa dovesse aumentare oltre 20, rimane a 20 e l’eccesso viene ignorato. Stessa cosa se viene richiesto di togliere una risorsa che non avete.
+
+DURATA DELLA PARTITA:
+
+La partita dura 10 giorni e ogni giorno è diviso in tre momenti distinti:
+- Mattina  
+- Pomeriggio  
+- Sera  
+
+LUOGHI:
+
+Sul tabellone di gioco sono presenti i seguenti luoghi:
+- Mercato
+- Cucina
+- Mulino
+- Castagneto
+- Bosco Vicino 
+- Bosco Lontano 
+- Focolare
+
+Ogni personaggio può essere assegnato a un luogo disponibile in ciascun momento della giornata, salvo effetti di carte o luoghi speciali.
+
+Sul tabellone, ogni luogo ha indicato le proprie caratteristiche.
+
+TURNO DI GIOCO:
+
+A. Avanzare il contatore dei giorni 
+All’inizio di ogni nuovo giorno si avanza il contatore dei giorni di 1 (questa fase si applica solo dal secondo giorno in poi, perché la partita inizia già sul giorno 1).
+ 
+B. Pescare la carta Giornata
+Si pesca 1 carta dal mazzo Giornata e se ne applica l’effetto. La carta Giornata rappresenta clima, umore, imprevisti e condizioni generali del giorno.
+
+C. Avanzare il segnalino sul momento del giorno (mattina/pomeriggio/sera)
+Prima che il giorno finisca, ci sarà un turno completo al mattino, pomeriggio e alla sera. Far avanzare il segnalino di conseguenza.
+ 
+D. Posizionare i personaggi nei vari luoghi
+I giocatori assegnano i personaggi disponibili ai luoghi disponibili durante il relativo momento del giorno.
+ 
+E. Risolvere i luoghi
+I luoghi si risolvono sempre in questo ordine: Mercato, Cucina, Mulino, Castagneto, Bosco vicino, Bosco lontano e focolare (in pratica seguendo l’ordine indicato dai rispettivi mazzi di carte sul tabellone).
+
+Ogni volta che un personaggio viene assegnato a un luogo:
+- prima pesca 1 carta evento dal mazzo di quel luogo e ne risolve gli effetti.
+- poi risolve l’effetto standard del luogo indicato sul tabellone.
+
+Anche se sono presenti più giocatori nello stesso luogo, la risoluzione deve essere fatta giocatore per giocatore. Prima un giocatore completa tutti i passaggi suo turno e poi tocca al successivo. Una carta evento non viene conservata per turni successivi, salvo quando il testo della carta dice esplicitamente di conservarla. Quando non ci sono più carta da pescare in quel luogo, bisogna rimescolare i relativi scarti per riformare di nuovo il mazzo e poi si perdono subito 2 Armonia (se disponibile), 1 Legna (se disponibile) e un’altra risorsa a scelta.
+
+Poi si ricomincia dal punto C (per passare dalla mattina al pomeriggio e dal pomeriggio alla sera).
+ 
+Dopo aver risolto il turno della sera, la giornata termina (si ricomincia dal punto A).
+
+F. Alla fine del decimo giorno, verificare se gli obiettivi sono stati raggiunti
+
+PERSONAGGI:
+
+Ogni personaggio ha un’abilità specifica che può essere però usata solo una volta per partita e delle restrizioni riguardo il posizionamento. Tali informazioni sono descritte direttamente sulla carta dei singoli personaggi.
+
+Se un personaggio (tramite una carta evento) diventa "stanco" oppure "malato", vuol dire che salta il prossimo momento della giornata (mattina, pomeriggio o sera).
